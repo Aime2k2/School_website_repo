@@ -1,0 +1,11 @@
+<?php
+session_start();
+
+if($_SESSION['role']!="teacher"){
+header("Location: ../login.php");
+}
+?>
+
+<h2>Teacher Dashboard</h2>
+
+<a href="../lectures/list.php">Manage Lectures</a>
